@@ -3,7 +3,7 @@
 **What NASA knows about fire in microgravity, how well it applies to future spacecraft, and where there is no data.**
 
 NASA Space Apps Challenge 2026 · "Flame in Freefall" · 
-microflame.onrender.com
+[microflame.onrender.com](microflame.onrender.com)
 
 ![Home screen](docs/images/home.png)
 ![Simulator with the NASA data panel and the 3D cabin (Moon selected)](docs/images/simulator.png)
